@@ -583,7 +583,7 @@
    "file": "ivano_frankivsk/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/1.1/today.png",
-   "updated_at": "2026-11-28T09:24:40+02:00"
+   "updated_at": "2026-11-28T15:25:36+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -619,7 +619,7 @@
    "file": "ivano_frankivsk/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.1/today.png",
-   "updated_at": "2026-11-27T21:20:21+02:00"
+   "updated_at": "2026-11-28T15:25:36+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -637,7 +637,7 @@
    "file": "ivano_frankivsk/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.1/today.png",
-   "updated_at": "2026-11-28T13:49:40+02:00"
+   "updated_at": "2026-11-28T15:25:36+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -646,7 +646,7 @@
    "file": "ivano_frankivsk/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.2/today.png",
-   "updated_at": "2026-11-28T09:34:41+02:00"
+   "updated_at": "2026-11-28T15:25:36+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -655,7 +655,7 @@
    "file": "ivano_frankivsk/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/5.1/today.png",
-   "updated_at": "2026-11-28T07:34:41+02:00"
+   "updated_at": "2026-11-28T15:25:36+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -673,7 +673,7 @@
    "file": "ivano_frankivsk/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.1/today.png",
-   "updated_at": "2026-11-27T21:20:21+02:00"
+   "updated_at": "2026-11-28T15:25:36+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -808,7 +808,7 @@
    "file": "khmelnytskyi/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/1.2/today.png",
-   "updated_at": "2026-11-27T20:06:54+02:00"
+   "updated_at": "2026-11-28T15:20:36+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -817,7 +817,7 @@
    "file": "khmelnytskyi/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.1/today.png",
-   "updated_at": "2026-11-27T20:06:54+02:00"
+   "updated_at": "2026-11-28T15:20:36+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -826,7 +826,7 @@
    "file": "khmelnytskyi/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.2/today.png",
-   "updated_at": "2026-11-27T20:06:54+02:00"
+   "updated_at": "2026-11-28T15:20:36+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -844,7 +844,7 @@
    "file": "khmelnytskyi/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/3.2/today.png",
-   "updated_at": "2026-11-28T14:08:41+02:00"
+   "updated_at": "2026-11-28T15:20:36+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -853,7 +853,7 @@
    "file": "khmelnytskyi/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/4.1/today.png",
-   "updated_at": "2026-11-27T20:06:54+02:00"
+   "updated_at": "2026-11-28T15:20:36+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -880,7 +880,7 @@
    "file": "khmelnytskyi/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/5.2/today.png",
-   "updated_at": "2026-11-27T20:06:54+02:00"
+   "updated_at": "2026-11-28T15:20:36+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -898,7 +898,7 @@
    "file": "khmelnytskyi/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/6.2/today.png",
-   "updated_at": "2026-11-27T20:06:54+02:00"
+   "updated_at": "2026-11-28T15:20:36+02:00"
   },
   {
    "region": "kyiv",
