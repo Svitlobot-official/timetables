@@ -1501,7 +1501,7 @@
    "file": "kyiv_oblast/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T09:56:48+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1699,7 +1699,7 @@
    "file": "odesa/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/3.1/today.png",
-   "updated_at": "2026-11-29T05:46:51+02:00"
+   "updated_at": "2026-11-29T09:56:48+02:00"
   },
   {
    "region": "odesa",
