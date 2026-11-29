@@ -592,7 +592,7 @@
    "file": "ivano_frankivsk/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/1.2/today.png",
-   "updated_at": "2026-11-29T08:51:51+02:00"
+   "updated_at": "2026-11-29T15:45:49+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -601,7 +601,7 @@
    "file": "ivano_frankivsk/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.1/today.png",
-   "updated_at": "2026-11-29T00:01:54+02:00"
+   "updated_at": "2026-11-29T15:45:49+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -1564,7 +1564,7 @@
    "file": "lviv/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/1.2/today.png",
-   "updated_at": "2026-11-29T00:01:54+02:00"
+   "updated_at": "2026-11-29T15:45:49+02:00"
   },
   {
    "region": "lviv",
@@ -1636,7 +1636,7 @@
    "file": "lviv/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/5.2/today.png",
-   "updated_at": "2026-11-29T13:48:43+02:00"
+   "updated_at": "2026-11-29T15:45:49+02:00"
   },
   {
    "region": "lviv",
@@ -2104,7 +2104,7 @@
    "file": "vinnytsia/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T15:40:48+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2185,7 +2185,7 @@
    "file": "vinnytsia/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T15:40:48+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2338,7 +2338,7 @@
    "file": "zaporizhzhia/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.2/today.png",
-   "updated_at": "2026-11-29T00:01:54+02:00"
+   "updated_at": "2026-11-29T15:40:48+02:00"
   },
   {
    "region": "zaporizhzhia",
