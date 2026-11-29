@@ -1,0 +1,56 @@
+{
+ "region": "zakarpattia",
+ "region_name": "Закарпатська область",
+ "group": "1.1",
+ "week_start": "2026-11-30",
+ "updated_at": "2026-11-29T20:10:40+02:00",
+ "source_updated_at": "2026-11-29T20:09:24+02:00",
+ "days": [
+  {
+   "date": "2026-11-30",
+   "weekday": "Понеділок",
+   "slots": [2, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0],
+   "outages": [
+    ["00:00", "00:30"],
+    ["08:00", "10:30"],
+    ["19:00", "21:00"]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-03",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}

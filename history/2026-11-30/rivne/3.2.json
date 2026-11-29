@@ -1,0 +1,54 @@
+{
+ "region": "rivne",
+ "region_name": "Рівненська область",
+ "group": "3.2",
+ "week_start": "2026-11-30",
+ "updated_at": "2026-11-29T21:55:40+02:00",
+ "source_updated_at": "2026-11-29T21:50:57+02:00",
+ "days": [
+  {
+   "date": "2026-11-30",
+   "weekday": "Понеділок",
+   "slots": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   "outages": [
+    ["12:00", "15:00"]
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-03",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}
