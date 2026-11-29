@@ -1483,7 +1483,7 @@
    "file": "kyiv_oblast/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T05:36:48+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1510,7 +1510,7 @@
    "file": "kyiv_oblast/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.2/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T05:36:48+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1519,7 +1519,7 @@
    "file": "kyiv_oblast/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T05:36:48+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1537,7 +1537,7 @@
    "file": "kyiv_oblast/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T05:36:48+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1546,7 +1546,7 @@
    "file": "kyiv_oblast/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2/today.png",
-   "updated_at": "2026-11-29T00:01:53+02:00"
+   "updated_at": "2026-11-29T05:36:48+02:00"
   },
   {
    "region": "lviv",
@@ -2482,7 +2482,7 @@
    "file": "zhytomyr/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/4.2/today.png",
-   "updated_at": "2026-11-29T00:36:51+02:00"
+   "updated_at": "2026-11-29T05:31:52+02:00"
   },
   {
    "region": "zhytomyr",
