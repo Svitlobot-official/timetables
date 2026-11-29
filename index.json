@@ -2023,7 +2023,7 @@
    "file": "ternopil/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/3.1/today.png",
-   "updated_at": "2026-11-29T20:35:40+02:00"
+   "updated_at": "2026-11-29T20:55:41+02:00"
   },
   {
    "region": "ternopil",
@@ -2086,7 +2086,7 @@
    "file": "ternopil/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/6.2/today.png",
-   "updated_at": "2026-11-29T20:35:40+02:00"
+   "updated_at": "2026-11-29T20:55:41+02:00"
   },
   {
    "region": "vinnytsia",
