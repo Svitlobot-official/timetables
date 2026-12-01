@@ -196,7 +196,7 @@
    "file": "chernihiv/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/5.1/today.png",
-   "updated_at": "2026-12-01T20:06:54+02:00"
+   "updated_at": "2026-12-01T22:16:54+02:00"
   },
   {
    "region": "chernihiv",
@@ -583,7 +583,7 @@
    "file": "ivano_frankivsk/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/1.1/today.png",
-   "updated_at": "2026-12-01T21:11:54+02:00"
+   "updated_at": "2026-12-01T22:16:54+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -1807,7 +1807,7 @@
    "file": "poltava/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/3.1/today.png",
-   "updated_at": "2026-12-01T19:26:53+02:00"
+   "updated_at": "2026-12-01T22:11:54+02:00"
   },
   {
    "region": "poltava",
@@ -1816,7 +1816,7 @@
    "file": "poltava/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/3.2/today.png",
-   "updated_at": "2026-12-01T19:26:53+02:00"
+   "updated_at": "2026-12-01T22:11:54+02:00"
   },
   {
    "region": "poltava",
@@ -2104,7 +2104,7 @@
    "file": "vinnytsia/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2/today.png",
-   "updated_at": "2026-12-01T21:16:50+02:00"
+   "updated_at": "2026-12-01T22:16:54+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2113,7 +2113,7 @@
    "file": "vinnytsia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1/today.png",
-   "updated_at": "2026-12-01T19:46:53+02:00"
+   "updated_at": "2026-12-01T22:16:54+02:00"
   },
   {
    "region": "vinnytsia",
