@@ -1564,7 +1564,7 @@
    "file": "lviv/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/1.2/today.png",
-   "updated_at": "2026-11-30T20:32:43+02:00"
+   "updated_at": "2026-12-01T12:16:53+02:00"
   },
   {
    "region": "lviv",
@@ -1573,7 +1573,7 @@
    "file": "lviv/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/2.1/today.png",
-   "updated_at": "2026-11-30T20:32:43+02:00"
+   "updated_at": "2026-12-01T12:16:53+02:00"
   },
   {
    "region": "lviv",
@@ -1627,7 +1627,7 @@
    "file": "lviv/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/5.1/today.png",
-   "updated_at": "2026-11-30T20:32:43+02:00"
+   "updated_at": "2026-12-01T12:16:53+02:00"
   },
   {
    "region": "lviv",
