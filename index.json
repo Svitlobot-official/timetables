@@ -2176,7 +2176,7 @@
    "file": "vinnytsia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2/today.png",
-   "updated_at": "2026-12-02T17:20:38+02:00"
+   "updated_at": "2026-12-02T19:50:37+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2500,7 +2500,7 @@
    "file": "zhytomyr/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2/today.png",
-   "updated_at": "2026-12-02T19:25:40+02:00"
+   "updated_at": "2026-12-02T19:45:40+02:00"
   },
   {
    "region": "zhytomyr",
