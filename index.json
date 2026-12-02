@@ -1600,7 +1600,7 @@
    "file": "lviv/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/3.2/today.png",
-   "updated_at": "2026-12-02T11:40:41+02:00"
+   "updated_at": "2026-12-02T15:30:41+02:00"
   },
   {
    "region": "lviv",
@@ -1618,7 +1618,7 @@
    "file": "lviv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/4.2/today.png",
-   "updated_at": "2026-12-02T11:40:41+02:00"
+   "updated_at": "2026-12-02T15:30:41+02:00"
   },
   {
    "region": "lviv",
@@ -1672,7 +1672,7 @@
    "file": "odesa/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/1.2/today.png",
-   "updated_at": "2026-12-02T11:35:38+02:00"
+   "updated_at": "2026-12-02T15:30:41+02:00"
   },
   {
    "region": "odesa",
@@ -1690,7 +1690,7 @@
    "file": "odesa/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/2.2/today.png",
-   "updated_at": "2026-12-02T13:30:37+02:00"
+   "updated_at": "2026-12-02T15:30:41+02:00"
   },
   {
    "region": "odesa",
