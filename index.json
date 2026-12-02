@@ -1636,7 +1636,7 @@
    "file": "lviv/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/5.2/today.png",
-   "updated_at": "2026-12-01T20:16:53+02:00"
+   "updated_at": "2026-12-02T19:25:40+02:00"
   },
   {
    "region": "lviv",
@@ -2419,7 +2419,7 @@
    "file": "zhytomyr/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1/today.png",
-   "updated_at": "2026-12-01T20:01:54+02:00"
+   "updated_at": "2026-12-02T19:25:40+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2428,7 +2428,7 @@
    "file": "zhytomyr/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.2/today.png",
-   "updated_at": "2026-12-01T20:01:54+02:00"
+   "updated_at": "2026-12-02T19:25:40+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2500,7 +2500,7 @@
    "file": "zhytomyr/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2/today.png",
-   "updated_at": "2026-12-01T20:01:54+02:00"
+   "updated_at": "2026-12-02T19:25:40+02:00"
   },
   {
    "region": "zhytomyr",
