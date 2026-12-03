@@ -538,7 +538,7 @@
    "file": "dnipro_dtek/14.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/14.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/14.1/today.png",
-   "updated_at": "2026-12-03T12:26:52+02:00"
+   "updated_at": "2026-12-03T17:05:45+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -556,7 +556,7 @@
    "file": "dnipro_dtek/16.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/16.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/16.1/today.png",
-   "updated_at": "2026-12-03T12:26:52+02:00"
+   "updated_at": "2026-12-03T17:05:45+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -574,7 +574,7 @@
    "file": "dnipro_dtek/18.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/18.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/18.1/today.png",
-   "updated_at": "2026-12-03T12:26:52+02:00"
+   "updated_at": "2026-12-03T17:05:45+02:00"
   },
   {
    "region": "ivano_frankivsk",
