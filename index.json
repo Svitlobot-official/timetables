@@ -151,7 +151,7 @@
    "file": "chernihiv/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/2.2/today.png",
-   "updated_at": "2026-12-03T07:46:51+02:00"
+   "updated_at": "2026-12-03T11:56:51+02:00"
   },
   {
    "region": "chernihiv",
@@ -2023,7 +2023,7 @@
    "file": "ternopil/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/3.1/today.png",
-   "updated_at": "2026-12-03T10:51:52+02:00"
+   "updated_at": "2026-12-03T11:51:52+02:00"
   },
   {
    "region": "ternopil",
