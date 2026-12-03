@@ -1501,7 +1501,7 @@
    "file": "kyiv_oblast/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1/today.png",
-   "updated_at": "2026-12-03T08:36:49+02:00"
+   "updated_at": "2026-12-03T08:56:48+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -2410,7 +2410,7 @@
    "file": "zaporizhzhia/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2/today.png",
-   "updated_at": "2026-12-03T01:21:54+02:00"
+   "updated_at": "2026-12-03T08:51:51+02:00"
   },
   {
    "region": "zhytomyr",
