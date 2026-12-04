@@ -2140,7 +2140,7 @@
    "file": "vinnytsia/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.2/today.png",
-   "updated_at": "2026-12-03T23:49:40+02:00"
+   "updated_at": "2026-12-04T05:46:51+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2149,7 +2149,7 @@
    "file": "vinnytsia/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1/today.png",
-   "updated_at": "2026-12-03T20:59:41+02:00"
+   "updated_at": "2026-12-04T05:46:51+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2158,7 +2158,7 @@
    "file": "vinnytsia/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2/today.png",
-   "updated_at": "2026-12-03T20:59:41+02:00"
+   "updated_at": "2026-12-04T05:46:51+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2338,7 +2338,7 @@
    "file": "zaporizhzhia/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.2/today.png",
-   "updated_at": "2026-12-03T21:54:43+02:00"
+   "updated_at": "2026-12-04T05:46:51+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2365,7 +2365,7 @@
    "file": "zaporizhzhia/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/4.1/today.png",
-   "updated_at": "2026-12-03T21:54:43+02:00"
+   "updated_at": "2026-12-04T05:46:51+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2392,7 +2392,7 @@
    "file": "zaporizhzhia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/5.2/today.png",
-   "updated_at": "2026-12-04T00:41:50+02:00"
+   "updated_at": "2026-12-04T05:46:51+02:00"
   },
   {
    "region": "zaporizhzhia",
