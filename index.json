@@ -610,7 +610,7 @@
    "file": "ivano_frankivsk/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.2/today.png",
-   "updated_at": "2026-12-03T21:14:46+02:00"
+   "updated_at": "2026-12-04T07:46:52+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -619,7 +619,7 @@
    "file": "ivano_frankivsk/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.1/today.png",
-   "updated_at": "2026-12-03T21:14:46+02:00"
+   "updated_at": "2026-12-04T07:46:52+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -682,7 +682,7 @@
    "file": "ivano_frankivsk/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.2/today.png",
-   "updated_at": "2026-12-03T21:14:46+02:00"
+   "updated_at": "2026-12-04T07:46:52+02:00"
   },
   {
    "region": "kharkiv",
@@ -1591,7 +1591,7 @@
    "file": "lviv/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/3.1/today.png",
-   "updated_at": "2026-12-03T20:54:44+02:00"
+   "updated_at": "2026-12-04T07:46:52+02:00"
   },
   {
    "region": "lviv",
@@ -1636,7 +1636,7 @@
    "file": "lviv/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/5.2/today.png",
-   "updated_at": "2026-12-03T20:54:44+02:00"
+   "updated_at": "2026-12-04T07:46:52+02:00"
   },
   {
    "region": "lviv",
@@ -1654,7 +1654,7 @@
    "file": "lviv/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/6.2/today.png",
-   "updated_at": "2026-12-03T20:54:44+02:00"
+   "updated_at": "2026-12-04T07:46:52+02:00"
   },
   {
    "region": "odesa",
