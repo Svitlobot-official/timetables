@@ -1816,7 +1816,7 @@
    "file": "poltava/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/3.2/today.png",
-   "updated_at": "2026-12-05T07:35:03+02:00"
+   "updated_at": "2026-12-05T08:45:04+02:00"
   },
   {
    "region": "poltava",
@@ -1825,7 +1825,7 @@
    "file": "poltava/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/4.1/today.png",
-   "updated_at": "2026-12-04T23:36:52+02:00"
+   "updated_at": "2026-12-05T08:45:04+02:00"
   },
   {
    "region": "poltava",
@@ -1843,7 +1843,7 @@
    "file": "poltava/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/5.1/today.png",
-   "updated_at": "2026-12-05T07:35:03+02:00"
+   "updated_at": "2026-12-05T08:45:04+02:00"
   },
   {
    "region": "poltava",
@@ -1861,7 +1861,7 @@
    "file": "poltava/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/6.1/today.png",
-   "updated_at": "2026-12-04T23:36:52+02:00"
+   "updated_at": "2026-12-05T08:45:04+02:00"
   },
   {
    "region": "poltava",
@@ -2113,7 +2113,7 @@
    "file": "vinnytsia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1/today.png",
-   "updated_at": "2026-12-05T07:59:58+02:00"
+   "updated_at": "2026-12-05T08:49:59+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2176,7 +2176,7 @@
    "file": "vinnytsia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2/today.png",
-   "updated_at": "2026-12-04T23:26:48+02:00"
+   "updated_at": "2026-12-05T08:49:59+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2509,7 +2509,7 @@
    "file": "zhytomyr/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.1/today.png",
-   "updated_at": "2026-12-05T08:25:03+02:00"
+   "updated_at": "2026-12-05T08:45:04+02:00"
   },
   {
    "region": "zhytomyr",
