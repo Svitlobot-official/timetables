@@ -1825,7 +1825,7 @@
    "file": "poltava/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/4.1/today.png",
-   "updated_at": "2026-12-05T08:45:04+02:00"
+   "updated_at": "2026-12-05T09:05:03+02:00"
   },
   {
    "region": "poltava",
@@ -1861,7 +1861,7 @@
    "file": "poltava/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/6.1/today.png",
-   "updated_at": "2026-12-05T08:45:04+02:00"
+   "updated_at": "2026-12-05T09:05:03+02:00"
   },
   {
    "region": "poltava",
@@ -2410,7 +2410,7 @@
    "file": "zaporizhzhia/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2/today.png",
-   "updated_at": "2026-12-05T08:20:02+02:00"
+   "updated_at": "2026-12-05T09:05:03+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2518,7 +2518,7 @@
    "file": "zhytomyr/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.2/today.png",
-   "updated_at": "2026-12-05T08:25:03+02:00"
+   "updated_at": "2026-12-05T09:05:03+02:00"
   }
  ]
 }
