@@ -817,7 +817,7 @@
    "file": "khmelnytskyi/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.1/today.png",
-   "updated_at": "2026-12-04T22:26:51+02:00"
+   "updated_at": "2026-12-05T10:00:03+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -826,7 +826,7 @@
    "file": "khmelnytskyi/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.2/today.png",
-   "updated_at": "2026-12-04T22:26:51+02:00"
+   "updated_at": "2026-12-05T10:00:03+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -853,7 +853,7 @@
    "file": "khmelnytskyi/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/4.1/today.png",
-   "updated_at": "2026-12-04T22:26:51+02:00"
+   "updated_at": "2026-12-05T10:00:03+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -871,7 +871,7 @@
    "file": "khmelnytskyi/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/5.1/today.png",
-   "updated_at": "2026-12-04T22:26:51+02:00"
+   "updated_at": "2026-12-05T10:00:03+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -880,7 +880,7 @@
    "file": "khmelnytskyi/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/5.2/today.png",
-   "updated_at": "2026-12-04T22:26:51+02:00"
+   "updated_at": "2026-12-05T10:00:03+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -1447,7 +1447,7 @@
    "file": "kyiv_oblast/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.1/today.png",
-   "updated_at": "2026-12-05T09:34:59+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1456,7 +1456,7 @@
    "file": "kyiv_oblast/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.2/today.png",
-   "updated_at": "2026-12-05T09:40:03+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1465,7 +1465,7 @@
    "file": "kyiv_oblast/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1/today.png",
-   "updated_at": "2026-12-05T06:30:03+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1474,7 +1474,7 @@
    "file": "kyiv_oblast/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.2/today.png",
-   "updated_at": "2026-12-05T06:30:03+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1483,7 +1483,7 @@
    "file": "kyiv_oblast/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1/today.png",
-   "updated_at": "2026-12-05T09:19:59+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1492,7 +1492,7 @@
    "file": "kyiv_oblast/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.2/today.png",
-   "updated_at": "2026-12-05T08:40:04+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1501,7 +1501,7 @@
    "file": "kyiv_oblast/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1/today.png",
-   "updated_at": "2026-12-05T09:19:59+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1510,7 +1510,7 @@
    "file": "kyiv_oblast/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.2/today.png",
-   "updated_at": "2026-12-05T09:19:59+02:00"
+   "updated_at": "2026-12-05T09:54:59+02:00"
   },
   {
    "region": "kyiv_oblast",
