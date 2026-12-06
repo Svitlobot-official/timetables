@@ -826,7 +826,7 @@
    "file": "khmelnytskyi/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.2/today.png",
-   "updated_at": "2026-12-06T00:01:56+02:00"
+   "updated_at": "2026-12-06T06:41:54+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -2158,7 +2158,7 @@
    "file": "vinnytsia/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2/today.png",
-   "updated_at": "2026-12-06T00:01:55+02:00"
+   "updated_at": "2026-12-06T06:41:54+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2329,7 +2329,7 @@
    "file": "zaporizhzhia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.1/today.png",
-   "updated_at": "2026-12-06T01:31:53+02:00"
+   "updated_at": "2026-12-06T06:41:54+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2401,7 +2401,7 @@
    "file": "zaporizhzhia/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.1/today.png",
-   "updated_at": "2026-12-06T05:56:53+02:00"
+   "updated_at": "2026-12-06T06:41:54+02:00"
   },
   {
    "region": "zaporizhzhia",
