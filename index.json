@@ -673,7 +673,7 @@
    "file": "ivano_frankivsk/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.1/today.png",
-   "updated_at": "2026-12-06T00:01:56+02:00"
+   "updated_at": "2026-12-06T15:53:50+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -682,7 +682,7 @@
    "file": "ivano_frankivsk/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.2/today.png",
-   "updated_at": "2026-12-06T00:01:56+02:00"
+   "updated_at": "2026-12-06T15:53:50+02:00"
   },
   {
    "region": "kharkiv",
