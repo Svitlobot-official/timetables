@@ -1,0 +1,55 @@
+{
+ "region": "khmelnytskyi",
+ "region_name": "Хмельницька область",
+ "group": "3.1",
+ "week_start": "2026-12-07",
+ "updated_at": "2026-12-06T20:08:51+02:00",
+ "source_updated_at": "2026-12-06T20:03:01+02:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Понеділок",
+   "slots": [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0],
+   "outages": [
+    ["06:00", "08:00"],
+    ["14:00", "18:00"]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}

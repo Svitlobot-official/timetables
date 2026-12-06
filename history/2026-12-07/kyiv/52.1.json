@@ -1,0 +1,56 @@
+{
+ "region": "kyiv",
+ "region_name": "Київ",
+ "group": "52.1",
+ "week_start": "2026-12-07",
+ "updated_at": "2026-12-06T21:03:46+02:00",
+ "source_updated_at": "2026-12-06T21:01:24+02:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Понеділок",
+   "slots": [2, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 3, 1, 1, 1, 1, 1, 0, 0],
+   "outages": [
+    ["00:00", "00:30"],
+    ["08:00", "13:00"],
+    ["16:30", "22:00"]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}

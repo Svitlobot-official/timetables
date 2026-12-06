@@ -1,0 +1,56 @@
+{
+ "region": "kharkiv",
+ "region_name": "Харківська область",
+ "group": "5.2",
+ "week_start": "2026-12-07",
+ "updated_at": "2026-12-06T21:58:50+02:00",
+ "source_updated_at": "2026-12-06T21:53:07+02:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Понеділок",
+   "slots": [1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 3, 1, 1, 1, 0, 0],
+   "outages": [
+    ["00:00", "01:00"],
+    ["08:00", "11:30"],
+    ["18:30", "22:00"]
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}
