@@ -1771,7 +1771,7 @@
    "file": "odesa/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/1.1/today.png",
-   "updated_at": "2026-12-07T18:51:55+02:00"
+   "updated_at": "2026-12-07T19:41:55+02:00"
   },
   {
    "region": "odesa",
@@ -1789,7 +1789,7 @@
    "file": "odesa/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/2.1/today.png",
-   "updated_at": "2026-12-07T19:36:58+02:00"
+   "updated_at": "2026-12-07T19:41:55+02:00"
   },
   {
    "region": "odesa",
@@ -2212,7 +2212,7 @@
    "file": "vinnytsia/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2/today.png",
-   "updated_at": "2026-12-07T19:21:55+02:00"
+   "updated_at": "2026-12-07T19:46:54+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2221,7 +2221,7 @@
    "file": "vinnytsia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1/today.png",
-   "updated_at": "2026-12-07T19:21:55+02:00"
+   "updated_at": "2026-12-07T19:46:54+02:00"
   },
   {
    "region": "vinnytsia",
