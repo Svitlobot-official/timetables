@@ -862,7 +862,7 @@
    "file": "khmelnytskyi/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/4.2/today.png",
-   "updated_at": "2026-12-07T04:01:07+02:00"
+   "updated_at": "2026-12-07T07:56:04+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -898,7 +898,7 @@
    "file": "khmelnytskyi/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/6.2/today.png",
-   "updated_at": "2026-12-07T04:01:07+02:00"
+   "updated_at": "2026-12-07T07:56:04+02:00"
   },
   {
    "region": "kirovohrad",
