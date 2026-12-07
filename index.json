@@ -187,7 +187,7 @@
    "file": "chernihiv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/4.2/today.png",
-   "updated_at": "2026-12-07T04:01:06+02:00"
+   "updated_at": "2026-12-07T08:56:03+02:00"
   },
   {
    "region": "chernihiv",
@@ -934,7 +934,7 @@
    "file": "kirovohrad/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.2/today.png",
-   "updated_at": "2026-12-07T04:01:09+02:00"
+   "updated_at": "2026-12-07T09:01:00+02:00"
   },
   {
    "region": "kirovohrad",
@@ -988,7 +988,7 @@
    "file": "kirovohrad/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.2/today.png",
-   "updated_at": "2026-12-07T04:01:09+02:00"
+   "updated_at": "2026-12-07T09:01:00+02:00"
   },
   {
    "region": "kirovohrad",
