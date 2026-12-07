@@ -151,7 +151,7 @@
    "file": "chernihiv/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/2.2/today.png",
-   "updated_at": "2026-12-07T04:01:06+02:00"
+   "updated_at": "2026-12-07T09:11:03+02:00"
   },
   {
    "region": "chernihiv",
@@ -178,7 +178,7 @@
    "file": "chernihiv/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/4.1/today.png",
-   "updated_at": "2026-12-07T04:01:06+02:00"
+   "updated_at": "2026-12-07T09:11:03+02:00"
   },
   {
    "region": "chernihiv",
@@ -1762,7 +1762,7 @@
    "file": "lviv/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/6.2/today.png",
-   "updated_at": "2026-12-07T04:01:07+02:00"
+   "updated_at": "2026-12-07T09:11:03+02:00"
   },
   {
    "region": "odesa",
@@ -1879,7 +1879,7 @@
    "file": "poltava/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/1.1/today.png",
-   "updated_at": "2026-12-07T08:31:04+02:00"
+   "updated_at": "2026-12-07T09:06:04+02:00"
   },
   {
    "region": "poltava",
@@ -1888,7 +1888,7 @@
    "file": "poltava/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/1.2/today.png",
-   "updated_at": "2026-12-07T08:31:04+02:00"
+   "updated_at": "2026-12-07T09:06:04+02:00"
   },
   {
    "region": "poltava",
@@ -1897,7 +1897,7 @@
    "file": "poltava/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/2.1/today.png",
-   "updated_at": "2026-12-07T08:31:04+02:00"
+   "updated_at": "2026-12-07T09:06:04+02:00"
   },
   {
    "region": "poltava",
@@ -1906,7 +1906,7 @@
    "file": "poltava/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/2.2/today.png",
-   "updated_at": "2026-12-07T08:31:04+02:00"
+   "updated_at": "2026-12-07T09:06:04+02:00"
   },
   {
    "region": "poltava",
@@ -1978,7 +1978,7 @@
    "file": "poltava/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/6.2/today.png",
-   "updated_at": "2026-12-07T04:01:07+02:00"
+   "updated_at": "2026-12-07T09:06:04+02:00"
   },
   {
    "region": "rivne",
@@ -2203,7 +2203,7 @@
    "file": "vinnytsia/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.1/today.png",
-   "updated_at": "2026-12-07T08:41:03+02:00"
+   "updated_at": "2026-12-07T09:11:03+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2230,7 +2230,7 @@
    "file": "vinnytsia/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.2/today.png",
-   "updated_at": "2026-12-07T04:01:06+02:00"
+   "updated_at": "2026-12-07T09:11:03+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2257,7 +2257,7 @@
    "file": "vinnytsia/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1/today.png",
-   "updated_at": "2026-12-07T07:21:01+02:00"
+   "updated_at": "2026-12-07T09:11:03+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2392,7 +2392,7 @@
    "file": "zakarpattia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/5.2/today.png",
-   "updated_at": "2026-12-07T04:01:08+02:00"
+   "updated_at": "2026-12-07T09:11:03+02:00"
   },
   {
    "region": "zakarpattia",
