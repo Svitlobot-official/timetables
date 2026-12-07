@@ -250,7 +250,7 @@
    "file": "dnipro_cek/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/1.2/today.png",
-   "updated_at": "2026-12-07T21:37:00+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -313,7 +313,7 @@
    "file": "dnipro_cek/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/4.1/today.png",
-   "updated_at": "2026-12-07T21:37:00+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -331,7 +331,7 @@
    "file": "dnipro_cek/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/5.1/today.png",
-   "updated_at": "2026-12-07T21:37:00+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -340,7 +340,7 @@
    "file": "dnipro_cek/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/5.2/today.png",
-   "updated_at": "2026-12-07T21:37:00+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -349,7 +349,7 @@
    "file": "dnipro_cek/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/6.1/today.png",
-   "updated_at": "2026-12-07T21:37:00+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -358,7 +358,7 @@
    "file": "dnipro_cek/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/6.2/today.png",
-   "updated_at": "2026-12-07T21:37:00+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -1591,7 +1591,7 @@
    "file": "kyiv_oblast/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1/today.png",
-   "updated_at": "2026-12-08T01:06:50+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1600,7 +1600,7 @@
    "file": "kyiv_oblast/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.2/today.png",
-   "updated_at": "2026-12-08T01:06:50+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1627,7 +1627,7 @@
    "file": "kyiv_oblast/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1/today.png",
-   "updated_at": "2026-12-07T22:26:55+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1636,7 +1636,7 @@
    "file": "kyiv_oblast/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.2/today.png",
-   "updated_at": "2026-12-07T22:26:55+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1645,7 +1645,7 @@
    "file": "kyiv_oblast/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1/today.png",
-   "updated_at": "2026-12-08T00:46:50+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1654,7 +1654,7 @@
    "file": "kyiv_oblast/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2/today.png",
-   "updated_at": "2026-12-08T00:46:50+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "lviv",
@@ -1807,7 +1807,7 @@
    "file": "odesa/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/3.1/today.png",
-   "updated_at": "2026-12-08T00:26:53+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "odesa",
@@ -1816,7 +1816,7 @@
    "file": "odesa/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/3.2/today.png",
-   "updated_at": "2026-12-08T00:26:53+02:00"
+   "updated_at": "2026-12-08T01:41:50+02:00"
   },
   {
    "region": "odesa",
