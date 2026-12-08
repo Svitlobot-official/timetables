@@ -304,7 +304,7 @@
    "file": "dnipro_cek/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/3.2/today.png",
-   "updated_at": "2026-12-07T21:37:00+02:00"
+   "updated_at": "2026-12-08T08:06:50+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -1951,7 +1951,7 @@
    "file": "poltava/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/5.1/today.png",
-   "updated_at": "2026-12-07T20:46:57+02:00"
+   "updated_at": "2026-12-08T08:01:53+02:00"
   },
   {
    "region": "poltava",
@@ -1960,7 +1960,7 @@
    "file": "poltava/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/5.2/today.png",
-   "updated_at": "2026-12-07T20:46:57+02:00"
+   "updated_at": "2026-12-08T08:01:53+02:00"
   },
   {
    "region": "poltava",
