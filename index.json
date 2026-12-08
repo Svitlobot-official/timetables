@@ -277,7 +277,7 @@
    "file": "dnipro_cek/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/2.2/today.png",
-   "updated_at": "2026-12-08T19:01:54+02:00"
+   "updated_at": "2026-12-08T19:51:53+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -331,7 +331,7 @@
    "file": "dnipro_cek/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_cek/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_cek/5.1/today.png",
-   "updated_at": "2026-12-08T01:41:50+02:00"
+   "updated_at": "2026-12-08T19:51:53+02:00"
   },
   {
    "region": "dnipro_cek",
@@ -610,7 +610,7 @@
    "file": "ivano_frankivsk/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.2/today.png",
-   "updated_at": "2026-12-08T11:56:53+02:00"
+   "updated_at": "2026-12-08T19:51:53+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -637,7 +637,7 @@
    "file": "ivano_frankivsk/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.1/today.png",
-   "updated_at": "2026-12-08T15:21:54+02:00"
+   "updated_at": "2026-12-08T19:51:53+02:00"
   },
   {
    "region": "ivano_frankivsk",
