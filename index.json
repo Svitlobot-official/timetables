@@ -2257,7 +2257,7 @@
    "file": "vinnytsia/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1/today.png",
-   "updated_at": "2026-12-09T09:31:49+02:00"
+   "updated_at": "2026-12-09T17:36:51+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2266,7 +2266,7 @@
    "file": "vinnytsia/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2/today.png",
-   "updated_at": "2026-12-09T05:16:50+02:00"
+   "updated_at": "2026-12-09T17:36:51+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2608,7 +2608,7 @@
    "file": "zhytomyr/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2/today.png",
-   "updated_at": "2026-12-08T20:51:53+02:00"
+   "updated_at": "2026-12-09T17:36:51+02:00"
   },
   {
    "region": "zhytomyr",
