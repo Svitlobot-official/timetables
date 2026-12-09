@@ -925,7 +925,7 @@
    "file": "kirovohrad/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.1/today.png",
-   "updated_at": "2026-12-09T05:51:50+02:00"
+   "updated_at": "2026-12-09T06:51:47+02:00"
   },
   {
    "region": "kirovohrad",
@@ -2113,7 +2113,7 @@
    "file": "ternopil/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/2.1/today.png",
-   "updated_at": "2026-12-09T05:51:50+02:00"
+   "updated_at": "2026-12-09T06:56:50+02:00"
   },
   {
    "region": "ternopil",
@@ -2140,7 +2140,7 @@
    "file": "ternopil/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/3.2/today.png",
-   "updated_at": "2026-12-09T05:51:50+02:00"
+   "updated_at": "2026-12-09T06:56:50+02:00"
   },
   {
    "region": "ternopil",
@@ -2194,7 +2194,7 @@
    "file": "ternopil/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/6.2/today.png",
-   "updated_at": "2026-12-09T06:01:51+02:00"
+   "updated_at": "2026-12-09T06:56:50+02:00"
   },
   {
    "region": "vinnytsia",
