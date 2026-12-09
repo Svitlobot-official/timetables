@@ -151,7 +151,7 @@
    "file": "chernihiv/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/2.2/today.png",
-   "updated_at": "2026-12-08T22:06:54+02:00"
+   "updated_at": "2026-12-09T08:41:50+02:00"
   },
   {
    "region": "chernihiv",
@@ -2545,7 +2545,7 @@
    "file": "zhytomyr/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.1/today.png",
-   "updated_at": "2026-12-08T20:51:53+02:00"
+   "updated_at": "2026-12-09T08:41:50+02:00"
   },
   {
    "region": "zhytomyr",
