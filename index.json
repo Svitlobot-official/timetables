@@ -1816,7 +1816,7 @@
    "file": "odesa/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/3.2/today.png",
-   "updated_at": "2026-12-10T03:21:54+02:00"
+   "updated_at": "2026-12-10T10:48:22+02:00"
   },
   {
    "region": "odesa",
@@ -1852,7 +1852,7 @@
    "file": "odesa/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/5.2/today.png",
-   "updated_at": "2026-12-09T22:47:49+02:00"
+   "updated_at": "2026-12-10T10:48:22+02:00"
   },
   {
    "region": "odesa",
