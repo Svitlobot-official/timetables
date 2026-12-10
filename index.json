@@ -1591,7 +1591,7 @@
    "file": "kyiv_oblast/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1/today.png",
-   "updated_at": "2026-12-10T22:08:23+02:00"
+   "updated_at": "2026-12-11T01:16:49+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1600,7 +1600,7 @@
    "file": "kyiv_oblast/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.2/today.png",
-   "updated_at": "2026-12-11T00:36:49+02:00"
+   "updated_at": "2026-12-11T01:16:49+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1627,7 +1627,7 @@
    "file": "kyiv_oblast/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1/today.png",
-   "updated_at": "2026-12-10T22:48:23+02:00"
+   "updated_at": "2026-12-11T01:16:49+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -2221,7 +2221,7 @@
    "file": "vinnytsia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1/today.png",
-   "updated_at": "2026-12-10T23:53:27+02:00"
+   "updated_at": "2026-12-11T01:16:49+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2257,7 +2257,7 @@
    "file": "vinnytsia/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1/today.png",
-   "updated_at": "2026-12-10T23:53:27+02:00"
+   "updated_at": "2026-12-11T01:16:49+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2266,7 +2266,7 @@
    "file": "vinnytsia/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.2/today.png",
-   "updated_at": "2026-12-11T00:31:47+02:00"
+   "updated_at": "2026-12-11T01:16:49+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2293,7 +2293,7 @@
    "file": "vinnytsia/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1/today.png",
-   "updated_at": "2026-12-10T20:58:26+02:00"
+   "updated_at": "2026-12-11T01:16:49+02:00"
   },
   {
    "region": "vinnytsia",
