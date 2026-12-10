@@ -646,7 +646,7 @@
    "file": "ivano_frankivsk/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.2/today.png",
-   "updated_at": "2026-12-10T17:58:26+02:00"
+   "updated_at": "2026-12-10T19:38:26+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -817,7 +817,7 @@
    "file": "khmelnytskyi/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/khmelnytskyi/2.1/today.png",
-   "updated_at": "2026-12-09T21:32:53+02:00"
+   "updated_at": "2026-12-10T19:38:26+02:00"
   },
   {
    "region": "khmelnytskyi",
@@ -1807,7 +1807,7 @@
    "file": "odesa/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/3.1/today.png",
-   "updated_at": "2026-12-10T17:58:26+02:00"
+   "updated_at": "2026-12-10T19:43:23+02:00"
   },
   {
    "region": "odesa",
@@ -1843,7 +1843,7 @@
    "file": "odesa/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/5.1/today.png",
-   "updated_at": "2026-12-10T03:21:54+02:00"
+   "updated_at": "2026-12-10T19:43:23+02:00"
   },
   {
    "region": "odesa",
@@ -1861,7 +1861,7 @@
    "file": "odesa/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/6.1/today.png",
-   "updated_at": "2026-12-09T21:12:49+02:00"
+   "updated_at": "2026-12-10T19:43:23+02:00"
   },
   {
    "region": "odesa",
@@ -1870,7 +1870,7 @@
    "file": "odesa/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/6.2/today.png",
-   "updated_at": "2026-12-09T21:12:49+02:00"
+   "updated_at": "2026-12-10T19:43:23+02:00"
   },
   {
    "region": "poltava",
