@@ -1555,7 +1555,7 @@
    "file": "kyiv_oblast/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.1/today.png",
-   "updated_at": "2026-12-11T12:01:49+02:00"
+   "updated_at": "2026-12-11T15:56:52+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1591,7 +1591,7 @@
    "file": "kyiv_oblast/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/3.1/today.png",
-   "updated_at": "2026-12-11T01:16:49+02:00"
+   "updated_at": "2026-12-11T15:56:52+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -2113,7 +2113,7 @@
    "file": "ternopil/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/2.1/today.png",
-   "updated_at": "2026-12-11T15:01:53+02:00"
+   "updated_at": "2026-12-11T15:56:52+02:00"
   },
   {
    "region": "ternopil",
@@ -2176,7 +2176,7 @@
    "file": "ternopil/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/5.2/today.png",
-   "updated_at": "2026-12-11T11:26:52+02:00"
+   "updated_at": "2026-12-11T15:56:52+02:00"
   },
   {
    "region": "ternopil",
