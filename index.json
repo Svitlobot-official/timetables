@@ -1645,7 +1645,7 @@
    "file": "kyiv_oblast/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1/today.png",
-   "updated_at": "2026-12-10T22:08:23+02:00"
+   "updated_at": "2026-12-11T04:41:49+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1654,7 +1654,7 @@
    "file": "kyiv_oblast/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2/today.png",
-   "updated_at": "2026-12-10T22:48:23+02:00"
+   "updated_at": "2026-12-11T04:41:49+02:00"
   },
   {
    "region": "lviv",
