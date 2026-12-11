@@ -2104,7 +2104,7 @@
    "file": "ternopil/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/1.2/today.png",
-   "updated_at": "2026-12-11T06:06:52+02:00"
+   "updated_at": "2026-12-11T08:06:52+02:00"
   },
   {
    "region": "ternopil",
@@ -2113,7 +2113,7 @@
    "file": "ternopil/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/2.1/today.png",
-   "updated_at": "2026-12-11T06:06:52+02:00"
+   "updated_at": "2026-12-11T08:06:53+02:00"
   },
   {
    "region": "ternopil",
@@ -2122,7 +2122,7 @@
    "file": "ternopil/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/2.2/today.png",
-   "updated_at": "2026-12-11T07:11:52+02:00"
+   "updated_at": "2026-12-11T08:06:53+02:00"
   },
   {
    "region": "ternopil",
@@ -2419,7 +2419,7 @@
    "file": "zaporizhzhia/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/1.1/today.png",
-   "updated_at": "2026-12-10T22:13:27+02:00"
+   "updated_at": "2026-12-11T08:06:53+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2428,7 +2428,7 @@
    "file": "zaporizhzhia/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/1.2/today.png",
-   "updated_at": "2026-12-11T01:06:53+02:00"
+   "updated_at": "2026-12-11T08:06:53+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2464,7 +2464,7 @@
    "file": "zaporizhzhia/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/3.2/today.png",
-   "updated_at": "2026-12-11T05:51:52+02:00"
+   "updated_at": "2026-12-11T08:06:53+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2500,7 +2500,7 @@
    "file": "zaporizhzhia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/5.2/today.png",
-   "updated_at": "2026-12-11T01:06:53+02:00"
+   "updated_at": "2026-12-11T08:06:53+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2518,7 +2518,7 @@
    "file": "zaporizhzhia/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2/today.png",
-   "updated_at": "2026-12-11T05:51:52+02:00"
+   "updated_at": "2026-12-11T08:06:53+02:00"
   },
   {
    "region": "zhytomyr",
