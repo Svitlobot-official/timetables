@@ -2239,7 +2239,7 @@
    "file": "vinnytsia/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.1/today.png",
-   "updated_at": "2026-12-12T17:56:50+02:00"
+   "updated_at": "2026-12-12T19:56:50+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2257,7 +2257,7 @@
    "file": "vinnytsia/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/4.1/today.png",
-   "updated_at": "2026-12-12T17:56:50+02:00"
+   "updated_at": "2026-12-12T19:56:50+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2275,7 +2275,7 @@
    "file": "vinnytsia/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.1/today.png",
-   "updated_at": "2026-12-12T15:31:52+02:00"
+   "updated_at": "2026-12-12T19:56:50+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2284,7 +2284,7 @@
    "file": "vinnytsia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2/today.png",
-   "updated_at": "2026-12-12T19:46:51+02:00"
+   "updated_at": "2026-12-12T19:56:50+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2293,7 +2293,7 @@
    "file": "vinnytsia/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1/today.png",
-   "updated_at": "2026-12-12T19:46:51+02:00"
+   "updated_at": "2026-12-12T19:56:50+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2302,7 +2302,7 @@
    "file": "vinnytsia/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.2/today.png",
-   "updated_at": "2026-12-12T19:46:51+02:00"
+   "updated_at": "2026-12-12T19:56:50+02:00"
   },
   {
    "region": "zakarpattia",
