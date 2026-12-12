@@ -1555,7 +1555,7 @@
    "file": "kyiv_oblast/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.1/today.png",
-   "updated_at": "2026-12-12T03:06:51+02:00"
+   "updated_at": "2026-12-12T03:16:54+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1564,7 +1564,7 @@
    "file": "kyiv_oblast/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/1.2/today.png",
-   "updated_at": "2026-12-12T03:06:51+02:00"
+   "updated_at": "2026-12-12T03:16:54+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -2563,7 +2563,7 @@
    "file": "zhytomyr/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.1/today.png",
-   "updated_at": "2026-12-11T22:01:58+02:00"
+   "updated_at": "2026-12-12T03:11:52+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2572,7 +2572,7 @@
    "file": "zhytomyr/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.2/today.png",
-   "updated_at": "2026-12-11T20:56:51+02:00"
+   "updated_at": "2026-12-12T03:11:52+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2599,7 +2599,7 @@
    "file": "zhytomyr/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.1/today.png",
-   "updated_at": "2026-12-11T20:56:51+02:00"
+   "updated_at": "2026-12-12T03:16:54+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2608,7 +2608,7 @@
    "file": "zhytomyr/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2/today.png",
-   "updated_at": "2026-12-11T20:56:51+02:00"
+   "updated_at": "2026-12-12T03:16:54+02:00"
   },
   {
    "region": "zhytomyr",
