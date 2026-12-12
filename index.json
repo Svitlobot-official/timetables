@@ -970,7 +970,7 @@
    "file": "kirovohrad/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.2/today.png",
-   "updated_at": "2026-12-12T07:31:50+02:00"
+   "updated_at": "2026-12-12T08:46:50+02:00"
   },
   {
    "region": "kirovohrad",
@@ -2230,7 +2230,7 @@
    "file": "vinnytsia/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.2/today.png",
-   "updated_at": "2026-12-11T21:11:52+02:00"
+   "updated_at": "2026-12-12T08:46:50+02:00"
   },
   {
    "region": "vinnytsia",
