@@ -2212,7 +2212,7 @@
    "file": "vinnytsia/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/1.2/today.png",
-   "updated_at": "2026-12-11T21:11:52+02:00"
+   "updated_at": "2026-12-12T21:30:10+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2284,7 +2284,7 @@
    "file": "vinnytsia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/5.2/today.png",
-   "updated_at": "2026-12-12T19:56:50+02:00"
+   "updated_at": "2026-12-12T21:30:10+02:00"
   },
   {
    "region": "vinnytsia",
