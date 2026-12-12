@@ -961,7 +961,7 @@
    "file": "kirovohrad/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.1/today.png",
-   "updated_at": "2026-12-12T14:51:53+02:00"
+   "updated_at": "2026-12-12T18:36:50+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1825,7 +1825,7 @@
    "file": "odesa/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/4.1/today.png",
-   "updated_at": "2026-12-12T18:26:54+02:00"
+   "updated_at": "2026-12-12T18:31:50+02:00"
   },
   {
    "region": "odesa",
@@ -1834,7 +1834,7 @@
    "file": "odesa/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/4.2/today.png",
-   "updated_at": "2026-12-12T18:26:54+02:00"
+   "updated_at": "2026-12-12T18:31:50+02:00"
   },
   {
    "region": "odesa",
@@ -2221,7 +2221,7 @@
    "file": "vinnytsia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1/today.png",
-   "updated_at": "2026-12-12T17:01:51+02:00"
+   "updated_at": "2026-12-12T18:31:50+02:00"
   },
   {
    "region": "vinnytsia",
