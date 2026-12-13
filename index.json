@@ -2089,13 +2089,121 @@
    "updated_at": "2026-12-13T00:01:58+02:00"
   },
   {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "1.1",
+   "file": "sumy/1.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/1.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/1.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "1.2",
+   "file": "sumy/1.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/1.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/1.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "2.1",
+   "file": "sumy/2.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/2.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/2.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "2.2",
+   "file": "sumy/2.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/2.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/2.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "3.1",
+   "file": "sumy/3.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/3.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/3.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "3.2",
+   "file": "sumy/3.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/3.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/3.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "4.1",
+   "file": "sumy/4.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/4.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/4.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "4.2",
+   "file": "sumy/4.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/4.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/4.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "5.1",
+   "file": "sumy/5.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/5.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/5.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "5.2",
+   "file": "sumy/5.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/5.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/5.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "6.1",
+   "file": "sumy/6.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/6.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/6.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "sumy",
+   "region_name": "Сумська область",
+   "group": "6.2",
+   "file": "sumy/6.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/sumy/6.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/sumy/6.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
    "region": "ternopil",
    "region_name": "Тернопільська область",
    "group": "1.1",
    "file": "ternopil/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/1.1/today.png",
-   "updated_at": "2026-12-13T00:01:58+02:00"
+   "updated_at": "2026-12-13T18:01:38+02:00"
   },
   {
    "region": "ternopil",
@@ -2104,7 +2212,7 @@
    "file": "ternopil/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/1.2/today.png",
-   "updated_at": "2026-12-13T00:01:58+02:00"
+   "updated_at": "2026-12-13T18:01:38+02:00"
   },
   {
    "region": "ternopil",
@@ -2303,6 +2411,114 @@
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.2/today.png",
    "updated_at": "2026-12-13T14:01:55+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "1.1",
+   "file": "volyn/1.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/1.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/1.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "1.2",
+   "file": "volyn/1.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/1.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/1.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "2.1",
+   "file": "volyn/2.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/2.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/2.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "2.2",
+   "file": "volyn/2.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/2.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/2.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "3.1",
+   "file": "volyn/3.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/3.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/3.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "3.2",
+   "file": "volyn/3.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/3.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/3.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "4.1",
+   "file": "volyn/4.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/4.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "4.2",
+   "file": "volyn/4.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/4.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "5.1",
+   "file": "volyn/5.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/5.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/5.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "5.2",
+   "file": "volyn/5.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/5.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/5.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "6.1",
+   "file": "volyn/6.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/6.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/6.1/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
+  },
+  {
+   "region": "volyn",
+   "region_name": "Волинська область",
+   "group": "6.2",
+   "file": "volyn/6.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/volyn/6.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/volyn/6.2/today.png",
+   "updated_at": "2026-12-13T17:56:38+02:00"
   },
   {
    "region": "zakarpattia",
