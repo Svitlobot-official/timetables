@@ -1,0 +1,54 @@
+{
+ "region": "ternopil",
+ "region_name": "Тернопільська область",
+ "group": "3.2",
+ "week_start": "2026-12-14",
+ "updated_at": "2026-12-13T22:18:56+02:00",
+ "source_updated_at": "2026-12-13T22:15:39+02:00",
+ "days": [
+  {
+   "date": "2026-12-14",
+   "weekday": "Понеділок",
+   "slots": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 0, 0, 0],
+   "outages": [
+    ["17:00", "20:30"]
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}

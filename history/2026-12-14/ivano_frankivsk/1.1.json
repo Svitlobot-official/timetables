@@ -1,0 +1,55 @@
+{
+ "region": "ivano_frankivsk",
+ "region_name": "Івано-Франківська область",
+ "group": "1.1",
+ "week_start": "2026-12-14",
+ "updated_at": "2026-12-13T20:28:54+02:00",
+ "source_updated_at": "2026-12-13T20:24:14+02:00",
+ "days": [
+  {
+   "date": "2026-12-14",
+   "weekday": "Понеділок",
+   "slots": [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0],
+   "outages": [
+    ["08:00", "10:30"],
+    ["16:00", "18:00"]
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}
