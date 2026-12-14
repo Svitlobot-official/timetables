@@ -178,7 +178,7 @@
    "file": "chernihiv/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/4.1/today.png",
-   "updated_at": "2026-12-14T04:01:58+02:00"
+   "updated_at": "2026-12-14T18:38:30+02:00"
   },
   {
    "region": "chernihiv",
@@ -187,7 +187,7 @@
    "file": "chernihiv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/4.2/today.png",
-   "updated_at": "2026-12-14T04:01:58+02:00"
+   "updated_at": "2026-12-14T18:38:30+02:00"
   },
   {
    "region": "chernihiv",
@@ -214,7 +214,7 @@
    "file": "chernihiv/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernihiv/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernihiv/6.1/today.png",
-   "updated_at": "2026-12-14T04:01:58+02:00"
+   "updated_at": "2026-12-14T18:38:30+02:00"
   },
   {
    "region": "chernihiv",
@@ -601,7 +601,7 @@
    "file": "ivano_frankivsk/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/2.1/today.png",
-   "updated_at": "2026-12-14T05:01:52+02:00"
+   "updated_at": "2026-12-14T18:38:30+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -2428,7 +2428,7 @@
    "file": "volyn/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/1.2/today.png",
-   "updated_at": "2026-12-14T04:02:00+02:00"
+   "updated_at": "2026-12-14T18:38:30+02:00"
   },
   {
    "region": "volyn",
