@@ -475,7 +475,7 @@
    "file": "dnipro_dtek/7.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/7.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/7.1/today.png",
-   "updated_at": "2026-12-14T04:01:56+02:00"
+   "updated_at": "2026-12-14T09:15:33+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -484,7 +484,7 @@
    "file": "dnipro_dtek/8.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/8.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/8.1/today.png",
-   "updated_at": "2026-12-14T04:01:56+02:00"
+   "updated_at": "2026-12-14T09:15:33+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -502,7 +502,7 @@
    "file": "dnipro_dtek/10.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/10.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/10.1/today.png",
-   "updated_at": "2026-12-14T04:01:57+02:00"
+   "updated_at": "2026-12-14T09:15:33+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -511,7 +511,7 @@
    "file": "dnipro_dtek/11.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/11.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/11.1/today.png",
-   "updated_at": "2026-12-14T04:01:57+02:00"
+   "updated_at": "2026-12-14T09:15:33+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -538,7 +538,7 @@
    "file": "dnipro_dtek/14.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/14.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/14.1/today.png",
-   "updated_at": "2026-12-14T04:01:57+02:00"
+   "updated_at": "2026-12-14T09:15:33+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -574,7 +574,7 @@
    "file": "dnipro_dtek/18.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/18.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/18.1/today.png",
-   "updated_at": "2026-12-14T04:01:57+02:00"
+   "updated_at": "2026-12-14T09:15:33+02:00"
   },
   {
    "region": "ivano_frankivsk",
