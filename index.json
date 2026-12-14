@@ -2419,7 +2419,7 @@
    "file": "volyn/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/1.1/today.png",
-   "updated_at": "2026-12-14T19:43:14+02:00"
+   "updated_at": "2026-12-14T20:18:16+02:00"
   },
   {
    "region": "volyn",
@@ -2428,7 +2428,7 @@
    "file": "volyn/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/1.2/today.png",
-   "updated_at": "2026-12-14T19:43:14+02:00"
+   "updated_at": "2026-12-14T20:18:16+02:00"
   },
   {
    "region": "volyn",
@@ -2455,7 +2455,7 @@
    "file": "volyn/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/3.1/today.png",
-   "updated_at": "2026-12-14T19:43:14+02:00"
+   "updated_at": "2026-12-14T20:18:16+02:00"
   },
   {
    "region": "volyn",
@@ -2473,7 +2473,7 @@
    "file": "volyn/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.1/today.png",
-   "updated_at": "2026-12-14T19:43:14+02:00"
+   "updated_at": "2026-12-14T20:18:16+02:00"
   },
   {
    "region": "volyn",
@@ -2491,7 +2491,7 @@
    "file": "volyn/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/5.1/today.png",
-   "updated_at": "2026-12-14T19:43:14+02:00"
+   "updated_at": "2026-12-14T20:18:16+02:00"
   },
   {
    "region": "volyn",
@@ -2527,7 +2527,7 @@
    "file": "zakarpattia/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/1.1/today.png",
-   "updated_at": "2026-12-14T08:45:36+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2536,7 +2536,7 @@
    "file": "zakarpattia/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/1.2/today.png",
-   "updated_at": "2026-12-14T17:13:31+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2554,7 +2554,7 @@
    "file": "zakarpattia/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/2.2/today.png",
-   "updated_at": "2026-12-14T18:43:17+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2563,7 +2563,7 @@
    "file": "zakarpattia/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/3.1/today.png",
-   "updated_at": "2026-12-14T04:01:59+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2572,7 +2572,7 @@
    "file": "zakarpattia/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/3.2/today.png",
-   "updated_at": "2026-12-14T04:01:59+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2590,7 +2590,7 @@
    "file": "zakarpattia/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/4.2/today.png",
-   "updated_at": "2026-12-14T04:01:59+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2599,7 +2599,7 @@
    "file": "zakarpattia/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/5.1/today.png",
-   "updated_at": "2026-12-14T08:45:36+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2608,7 +2608,7 @@
    "file": "zakarpattia/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/5.2/today.png",
-   "updated_at": "2026-12-14T17:13:31+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2617,7 +2617,7 @@
    "file": "zakarpattia/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/6.1/today.png",
-   "updated_at": "2026-12-14T04:01:59+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zakarpattia",
@@ -2626,7 +2626,7 @@
    "file": "zakarpattia/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zakarpattia/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zakarpattia/6.2/today.png",
-   "updated_at": "2026-12-14T17:13:31+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2779,7 +2779,7 @@
    "file": "zhytomyr/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.1/today.png",
-   "updated_at": "2026-12-14T04:01:59+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2788,7 +2788,7 @@
    "file": "zhytomyr/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.2/today.png",
-   "updated_at": "2026-12-14T04:01:59+02:00"
+   "updated_at": "2026-12-14T20:13:17+02:00"
   },
   {
    "region": "zhytomyr",
