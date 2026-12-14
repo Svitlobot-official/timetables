@@ -1573,7 +1573,7 @@
    "file": "kyiv_oblast/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1/today.png",
-   "updated_at": "2026-12-14T04:01:56+02:00"
+   "updated_at": "2026-12-14T18:33:29+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -2743,7 +2743,7 @@
    "file": "zhytomyr/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1/today.png",
-   "updated_at": "2026-12-14T04:01:59+02:00"
+   "updated_at": "2026-12-14T18:33:29+02:00"
   },
   {
    "region": "zhytomyr",
