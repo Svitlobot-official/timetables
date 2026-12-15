@@ -2122,7 +2122,7 @@
    "file": "sumy/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/2.2/today.png",
-   "updated_at": "2026-12-15T01:06:52+02:00"
+   "updated_at": "2026-12-15T02:31:52+02:00"
   },
   {
    "region": "sumy",
@@ -2131,7 +2131,7 @@
    "file": "sumy/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/3.1/today.png",
-   "updated_at": "2026-12-15T01:06:52+02:00"
+   "updated_at": "2026-12-15T02:31:52+02:00"
   },
   {
    "region": "sumy",
@@ -2140,7 +2140,7 @@
    "file": "sumy/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/3.2/today.png",
-   "updated_at": "2026-12-15T01:06:52+02:00"
+   "updated_at": "2026-12-15T02:31:52+02:00"
   },
   {
    "region": "sumy",
