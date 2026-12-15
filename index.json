@@ -2221,7 +2221,7 @@
    "file": "ternopil/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/2.1/today.png",
-   "updated_at": "2026-12-15T12:06:55+02:00"
+   "updated_at": "2026-12-15T16:51:55+02:00"
   },
   {
    "region": "ternopil",
@@ -2248,7 +2248,7 @@
    "file": "ternopil/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/3.2/today.png",
-   "updated_at": "2026-12-15T10:46:55+02:00"
+   "updated_at": "2026-12-15T16:51:55+02:00"
   },
   {
    "region": "ternopil",
