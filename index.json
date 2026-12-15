@@ -925,7 +925,7 @@
    "file": "kirovohrad/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.1/today.png",
-   "updated_at": "2026-12-14T23:38:13+02:00"
+   "updated_at": "2026-12-15T04:51:55+02:00"
   },
   {
    "region": "kirovohrad",
@@ -2653,7 +2653,7 @@
    "file": "zaporizhzhia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/2.1/today.png",
-   "updated_at": "2026-12-14T21:28:18+02:00"
+   "updated_at": "2026-12-15T04:51:55+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2680,7 +2680,7 @@
    "file": "zaporizhzhia/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/3.2/today.png",
-   "updated_at": "2026-12-14T21:28:18+02:00"
+   "updated_at": "2026-12-15T04:51:55+02:00"
   },
   {
    "region": "zaporizhzhia",
