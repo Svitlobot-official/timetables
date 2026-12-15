@@ -16,7 +16,7 @@
    "file": "cherkasy/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/cherkasy/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/cherkasy/1.1/today.png",
-   "updated_at": "2026-12-15T21:51:55+02:00"
+   "updated_at": "2026-12-16T00:21:50+02:00"
   },
   {
    "region": "cherkasy",
@@ -25,7 +25,7 @@
    "file": "cherkasy/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/cherkasy/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/cherkasy/1.2/today.png",
-   "updated_at": "2026-12-15T21:51:55+02:00"
+   "updated_at": "2026-12-16T00:21:50+02:00"
   },
   {
    "region": "cherkasy",
@@ -34,7 +34,7 @@
    "file": "cherkasy/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/cherkasy/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/cherkasy/2.1/today.png",
-   "updated_at": "2026-12-15T21:51:55+02:00"
+   "updated_at": "2026-12-16T00:21:50+02:00"
   },
   {
    "region": "cherkasy",
@@ -115,7 +115,7 @@
    "file": "cherkasy/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/cherkasy/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/cherkasy/6.2/today.png",
-   "updated_at": "2026-12-15T21:51:55+02:00"
+   "updated_at": "2026-12-16T00:21:50+02:00"
   },
   {
    "region": "chernihiv",
