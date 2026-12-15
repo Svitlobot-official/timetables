@@ -1879,7 +1879,7 @@
    "file": "poltava/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/1.1/today.png",
-   "updated_at": "2026-12-15T21:01:55+02:00"
+   "updated_at": "2026-12-15T22:46:54+02:00"
   },
   {
    "region": "poltava",
@@ -1978,7 +1978,7 @@
    "file": "poltava/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/poltava/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/poltava/6.2/today.png",
-   "updated_at": "2026-12-15T21:01:55+02:00"
+   "updated_at": "2026-12-15T22:46:54+02:00"
   },
   {
    "region": "rivne",
@@ -2770,7 +2770,7 @@
    "file": "zhytomyr/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.2/today.png",
-   "updated_at": "2026-12-15T21:16:57+02:00"
+   "updated_at": "2026-12-15T22:46:54+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2815,7 +2815,7 @@
    "file": "zhytomyr/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.1/today.png",
-   "updated_at": "2026-12-15T21:16:57+02:00"
+   "updated_at": "2026-12-15T22:46:54+02:00"
   },
   {
    "region": "zhytomyr",
