@@ -2833,7 +2833,7 @@
    "file": "zhytomyr/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.1/today.png",
-   "updated_at": "2026-12-17T22:06:55+02:00"
+   "updated_at": "2026-12-18T00:46:53+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2842,7 +2842,7 @@
    "file": "zhytomyr/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.2/today.png",
-   "updated_at": "2026-12-17T22:01:55+02:00"
+   "updated_at": "2026-12-18T00:46:53+02:00"
   }
  ]
 }
