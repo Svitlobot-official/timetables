@@ -2239,7 +2239,7 @@
    "file": "ternopil/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/3.1/today.png",
-   "updated_at": "2026-12-17T23:06:56+02:00"
+   "updated_at": "2026-12-18T13:01:52+02:00"
   },
   {
    "region": "ternopil",
@@ -2293,7 +2293,7 @@
    "file": "ternopil/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/6.1/today.png",
-   "updated_at": "2026-12-17T23:06:56+02:00"
+   "updated_at": "2026-12-18T13:01:52+02:00"
   },
   {
    "region": "ternopil",
@@ -2473,7 +2473,7 @@
    "file": "volyn/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.1/today.png",
-   "updated_at": "2026-12-17T22:11:54+02:00"
+   "updated_at": "2026-12-18T13:06:50+02:00"
   },
   {
    "region": "volyn",
@@ -2482,7 +2482,7 @@
    "file": "volyn/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.2/today.png",
-   "updated_at": "2026-12-17T22:11:54+02:00"
+   "updated_at": "2026-12-18T13:06:50+02:00"
   },
   {
    "region": "volyn",
