@@ -619,7 +619,7 @@
    "file": "ivano_frankivsk/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.1/today.png",
-   "updated_at": "2026-12-17T21:56:55+02:00"
+   "updated_at": "2026-12-18T14:56:52+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -637,7 +637,7 @@
    "file": "ivano_frankivsk/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/4.1/today.png",
-   "updated_at": "2026-12-17T21:56:55+02:00"
+   "updated_at": "2026-12-18T14:56:52+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -2257,7 +2257,7 @@
    "file": "ternopil/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/4.1/today.png",
-   "updated_at": "2026-12-17T23:06:56+02:00"
+   "updated_at": "2026-12-18T14:56:52+02:00"
   },
   {
    "region": "ternopil",
@@ -2293,7 +2293,7 @@
    "file": "ternopil/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/6.1/today.png",
-   "updated_at": "2026-12-18T13:01:52+02:00"
+   "updated_at": "2026-12-18T14:56:52+02:00"
   },
   {
    "region": "ternopil",
