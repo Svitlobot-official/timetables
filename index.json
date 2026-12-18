@@ -1609,7 +1609,7 @@
    "file": "kyiv_oblast/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/4.1/today.png",
-   "updated_at": "2026-12-18T03:06:50+02:00"
+   "updated_at": "2026-12-18T05:31:51+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1627,7 +1627,7 @@
    "file": "kyiv_oblast/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.1/today.png",
-   "updated_at": "2026-12-18T03:56:53+02:00"
+   "updated_at": "2026-12-18T05:31:51+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1636,7 +1636,7 @@
    "file": "kyiv_oblast/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/5.2/today.png",
-   "updated_at": "2026-12-18T03:56:53+02:00"
+   "updated_at": "2026-12-18T05:31:51+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1645,7 +1645,7 @@
    "file": "kyiv_oblast/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.1/today.png",
-   "updated_at": "2026-12-18T03:56:53+02:00"
+   "updated_at": "2026-12-18T05:31:51+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -1654,7 +1654,7 @@
    "file": "kyiv_oblast/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/6.2/today.png",
-   "updated_at": "2026-12-18T03:56:53+02:00"
+   "updated_at": "2026-12-18T05:31:51+02:00"
   },
   {
    "region": "lviv",
@@ -2401,7 +2401,7 @@
    "file": "vinnytsia/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/6.1/today.png",
-   "updated_at": "2026-12-17T22:16:54+02:00"
+   "updated_at": "2026-12-18T05:31:51+02:00"
   },
   {
    "region": "vinnytsia",
