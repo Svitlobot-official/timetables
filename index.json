@@ -628,7 +628,7 @@
    "file": "ivano_frankivsk/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/3.2/today.png",
-   "updated_at": "2026-12-17T21:56:55+02:00"
+   "updated_at": "2026-12-18T12:01:54+02:00"
   },
   {
    "region": "ivano_frankivsk",
@@ -682,7 +682,7 @@
    "file": "ivano_frankivsk/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ivano_frankivsk/6.2/today.png",
-   "updated_at": "2026-12-17T21:56:55+02:00"
+   "updated_at": "2026-12-18T12:01:54+02:00"
   },
   {
    "region": "kharkiv",
@@ -1573,7 +1573,7 @@
    "file": "kyiv_oblast/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1/today.png",
-   "updated_at": "2026-12-17T23:51:52+02:00"
+   "updated_at": "2026-12-18T12:06:51+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -2824,7 +2824,7 @@
    "file": "zhytomyr/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/5.2/today.png",
-   "updated_at": "2026-12-17T22:01:55+02:00"
+   "updated_at": "2026-12-18T12:01:54+02:00"
   },
   {
    "region": "zhytomyr",
