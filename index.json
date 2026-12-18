@@ -226,6 +226,114 @@
    "updated_at": "2026-12-17T22:31:54+02:00"
   },
   {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "1",
+   "file": "chernivtsi/1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/1/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "2",
+   "file": "chernivtsi/2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/2/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "3",
+   "file": "chernivtsi/3.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/3.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/3/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "4",
+   "file": "chernivtsi/4.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/4.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/4/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "5",
+   "file": "chernivtsi/5.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/5.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/5/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "6",
+   "file": "chernivtsi/6.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/6.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/6/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "7",
+   "file": "chernivtsi/7.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/7.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/7/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "8",
+   "file": "chernivtsi/8.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/8.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/8/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "9",
+   "file": "chernivtsi/9.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/9.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/9/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "10",
+   "file": "chernivtsi/10.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/10.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/10/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "11",
+   "file": "chernivtsi/11.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/11.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/11/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "chernivtsi",
+   "region_name": "Чернівецька область",
+   "group": "12",
+   "file": "chernivtsi/12.json",
+   "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/12.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/12/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
    "region": "dnipro_cek",
    "region_name": "Дніпро та область — ЦЕК",
    "group": "1",
@@ -1763,6 +1871,114 @@
    "image": "https://api.svitlobot.in.ua/timetables/lviv/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/6.2/today.png",
    "updated_at": "2026-12-18T17:41:53+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "1.1",
+   "file": "mykolaiv/1.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/1.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/1.1/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "1.2",
+   "file": "mykolaiv/1.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/1.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/1.2/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "2.1",
+   "file": "mykolaiv/2.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.1/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "2.2",
+   "file": "mykolaiv/2.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.2/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "3.1",
+   "file": "mykolaiv/3.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.1/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "3.2",
+   "file": "mykolaiv/3.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.2/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "4.1",
+   "file": "mykolaiv/4.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.1/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "4.2",
+   "file": "mykolaiv/4.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "5.1",
+   "file": "mykolaiv/5.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.1/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "5.2",
+   "file": "mykolaiv/5.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.2/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "6.1",
+   "file": "mykolaiv/6.1.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.1.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.1/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
+  },
+  {
+   "region": "mykolaiv",
+   "region_name": "Миколаївська область",
+   "group": "6.2",
+   "file": "mykolaiv/6.2.json",
+   "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.2.png",
+   "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.2/today.png",
+   "updated_at": "2026-12-18T17:44:03+02:00"
   },
   {
    "region": "odesa",
