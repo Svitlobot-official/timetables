@@ -1780,7 +1780,7 @@
    "file": "lviv/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/1.2/today.png",
-   "updated_at": "2026-12-19T07:31:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "lviv",
@@ -1843,7 +1843,7 @@
    "file": "lviv/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/5.1/today.png",
-   "updated_at": "2026-12-19T07:31:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "lviv",
@@ -1861,7 +1861,7 @@
    "file": "lviv/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/6.1/today.png",
-   "updated_at": "2026-12-19T07:31:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "lviv",
@@ -1870,7 +1870,7 @@
    "file": "lviv/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/6.2/today.png",
-   "updated_at": "2026-12-19T07:31:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "mykolaiv",
@@ -2959,7 +2959,7 @@
    "file": "zhytomyr/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1/today.png",
-   "updated_at": "2026-12-19T07:56:53+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2968,7 +2968,7 @@
    "file": "zhytomyr/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.2/today.png",
-   "updated_at": "2026-12-19T07:56:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2977,7 +2977,7 @@
    "file": "zhytomyr/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.1/today.png",
-   "updated_at": "2026-12-19T07:56:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2986,7 +2986,7 @@
    "file": "zhytomyr/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/2.2/today.png",
-   "updated_at": "2026-12-19T07:56:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   },
   {
    "region": "zhytomyr",
@@ -3058,7 +3058,7 @@
    "file": "zhytomyr/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/6.2/today.png",
-   "updated_at": "2026-12-19T07:56:54+02:00"
+   "updated_at": "2026-12-19T09:16:53+02:00"
   }
  ]
 }
