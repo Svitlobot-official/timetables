@@ -1771,7 +1771,7 @@
    "file": "lviv/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/1.1/today.png",
-   "updated_at": "2026-12-18T20:59:10+02:00"
+   "updated_at": "2026-12-19T10:46:53+02:00"
   },
   {
    "region": "lviv",
@@ -1825,7 +1825,7 @@
    "file": "lviv/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/4.1/today.png",
-   "updated_at": "2026-12-18T20:59:10+02:00"
+   "updated_at": "2026-12-19T10:46:53+02:00"
   },
   {
    "region": "lviv",
@@ -1834,7 +1834,7 @@
    "file": "lviv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/4.2/today.png",
-   "updated_at": "2026-12-18T20:59:10+02:00"
+   "updated_at": "2026-12-19T10:46:53+02:00"
   },
   {
    "region": "lviv",
@@ -1852,7 +1852,7 @@
    "file": "lviv/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/lviv/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/lviv/5.2/today.png",
-   "updated_at": "2026-12-18T20:59:10+02:00"
+   "updated_at": "2026-12-19T10:46:53+02:00"
   },
   {
    "region": "lviv",
@@ -2338,7 +2338,7 @@
    "file": "sumy/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/2.2/today.png",
-   "updated_at": "2026-12-19T09:51:52+02:00"
+   "updated_at": "2026-12-19T10:41:49+02:00"
   },
   {
    "region": "sumy",
@@ -2347,7 +2347,7 @@
    "file": "sumy/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/3.1/today.png",
-   "updated_at": "2026-12-19T09:51:52+02:00"
+   "updated_at": "2026-12-19T10:41:49+02:00"
   },
   {
    "region": "sumy",
@@ -2365,7 +2365,7 @@
    "file": "sumy/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/4.1/today.png",
-   "updated_at": "2026-12-19T09:51:52+02:00"
+   "updated_at": "2026-12-19T10:41:49+02:00"
   },
   {
    "region": "sumy",
@@ -2401,7 +2401,7 @@
    "file": "sumy/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/6.1/today.png",
-   "updated_at": "2026-12-19T09:51:52+02:00"
+   "updated_at": "2026-12-19T10:41:49+02:00"
   },
   {
    "region": "sumy",
