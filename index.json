@@ -1069,7 +1069,7 @@
    "file": "kirovohrad/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.1/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T05:36:52+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1078,7 +1078,7 @@
    "file": "kirovohrad/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.2/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T05:36:52+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1087,7 +1087,7 @@
    "file": "kirovohrad/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.1/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T05:36:52+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1096,7 +1096,7 @@
    "file": "kirovohrad/5.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.2/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T05:36:52+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1105,7 +1105,7 @@
    "file": "kirovohrad/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/6.1/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T05:36:52+02:00"
   },
   {
    "region": "kirovohrad",
@@ -2077,7 +2077,7 @@
    "file": "odesa/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/6.1/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T05:31:53+02:00"
   },
   {
    "region": "odesa",
