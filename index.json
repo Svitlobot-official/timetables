@@ -1897,7 +1897,7 @@
    "file": "mykolaiv/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.1/today.png",
-   "updated_at": "2026-12-21T11:44:33+02:00"
+   "updated_at": "2026-12-21T13:44:35+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1906,7 +1906,7 @@
    "file": "mykolaiv/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.2/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T13:44:35+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1915,7 +1915,7 @@
    "file": "mykolaiv/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.1/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T13:44:35+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1924,7 +1924,7 @@
    "file": "mykolaiv/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.2/today.png",
-   "updated_at": "2026-12-21T09:17:05+02:00"
+   "updated_at": "2026-12-21T13:44:35+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1933,7 +1933,7 @@
    "file": "mykolaiv/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.1/today.png",
-   "updated_at": "2026-12-21T07:32:03+02:00"
+   "updated_at": "2026-12-21T13:44:35+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1942,7 +1942,7 @@
    "file": "mykolaiv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2/today.png",
-   "updated_at": "2026-12-21T09:17:05+02:00"
+   "updated_at": "2026-12-21T13:44:35+02:00"
   },
   {
    "region": "mykolaiv",
@@ -2437,7 +2437,7 @@
    "file": "ternopil/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/2.1/today.png",
-   "updated_at": "2026-12-21T12:34:37+02:00"
+   "updated_at": "2026-12-21T13:49:38+02:00"
   },
   {
    "region": "ternopil",
@@ -2455,7 +2455,7 @@
    "file": "ternopil/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/3.1/today.png",
-   "updated_at": "2026-12-21T07:37:04+02:00"
+   "updated_at": "2026-12-21T13:49:38+02:00"
   },
   {
    "region": "ternopil",
@@ -2464,7 +2464,7 @@
    "file": "ternopil/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/3.2/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T13:49:38+02:00"
   },
   {
    "region": "ternopil",
@@ -2482,7 +2482,7 @@
    "file": "ternopil/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/ternopil/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/ternopil/4.2/today.png",
-   "updated_at": "2026-12-21T04:01:57+02:00"
+   "updated_at": "2026-12-21T13:49:38+02:00"
   },
   {
    "region": "ternopil",
