@@ -2860,7 +2860,7 @@
    "file": "zaporizhzhia/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/1.2/today.png",
-   "updated_at": "2026-12-25T17:25:10+02:00"
+   "updated_at": "2026-12-25T20:10:10+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2905,7 +2905,7 @@
    "file": "zaporizhzhia/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/4.1/today.png",
-   "updated_at": "2026-12-25T17:25:10+02:00"
+   "updated_at": "2026-12-25T20:10:10+02:00"
   },
   {
    "region": "zaporizhzhia",
