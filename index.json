@@ -1942,7 +1942,7 @@
    "file": "mykolaiv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2/today.png",
-   "updated_at": "2026-12-24T22:22:37+02:00"
+   "updated_at": "2026-12-25T17:05:09+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1978,7 +1978,7 @@
    "file": "mykolaiv/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.2/today.png",
-   "updated_at": "2026-12-24T22:22:37+02:00"
+   "updated_at": "2026-12-25T17:05:09+02:00"
   },
   {
    "region": "odesa",
