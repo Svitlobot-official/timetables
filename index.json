@@ -2941,7 +2941,7 @@
    "file": "zaporizhzhia/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.1/today.png",
-   "updated_at": "2026-12-25T21:30:52+02:00"
+   "updated_at": "2026-12-26T16:00:09+02:00"
   },
   {
    "region": "zaporizhzhia",
@@ -2950,7 +2950,7 @@
    "file": "zaporizhzhia/6.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zaporizhzhia/6.2/today.png",
-   "updated_at": "2026-12-25T21:30:52+02:00"
+   "updated_at": "2026-12-26T16:00:09+02:00"
   },
   {
    "region": "zhytomyr",
