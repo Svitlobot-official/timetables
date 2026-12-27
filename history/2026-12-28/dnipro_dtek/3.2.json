@@ -1,0 +1,52 @@
+{
+ "region": "dnipro_dtek",
+ "region_name": "Дніпро та область — ДТЕК",
+ "group": "3.2",
+ "week_start": "2026-12-28",
+ "updated_at": "2026-12-21T04:01:57+02:00",
+ "source_updated_at": "2026-12-21T03:56:06+02:00",
+ "days": [
+  {
+   "date": "2026-12-28",
+   "weekday": "Понеділок",
+   "slots": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   "outages": []
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Вівторок",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Середа",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Четвер",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "П’ятниця",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Субота",
+   "slots": null,
+   "outages": null
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Неділя",
+   "slots": null,
+   "outages": null
+  }
+ ]
+}
