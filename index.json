@@ -2689,7 +2689,7 @@
    "file": "volyn/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.1/today.png",
-   "updated_at": "2026-12-28T13:07:26+02:00"
+   "updated_at": "2026-12-28T19:32:53+02:00"
   },
   {
    "region": "volyn",
@@ -2698,7 +2698,7 @@
    "file": "volyn/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.2/today.png",
-   "updated_at": "2026-12-28T13:07:26+02:00"
+   "updated_at": "2026-12-28T19:32:53+02:00"
   },
   {
    "region": "volyn",
@@ -2707,7 +2707,7 @@
    "file": "volyn/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/5.1/today.png",
-   "updated_at": "2026-12-28T13:07:26+02:00"
+   "updated_at": "2026-12-28T19:32:53+02:00"
   },
   {
    "region": "volyn",
