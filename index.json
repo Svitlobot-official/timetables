@@ -241,7 +241,7 @@
    "file": "chernivtsi/2.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/2/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "chernivtsi",
@@ -250,7 +250,7 @@
    "file": "chernivtsi/3.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/3.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/3/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "chernivtsi",
@@ -268,7 +268,7 @@
    "file": "chernivtsi/5.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/5.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/5/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "chernivtsi",
@@ -277,7 +277,7 @@
    "file": "chernivtsi/6.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/6.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/6/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "chernivtsi",
@@ -286,7 +286,7 @@
    "file": "chernivtsi/7.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/7.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/7/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "chernivtsi",
@@ -313,7 +313,7 @@
    "file": "chernivtsi/10.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/10.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/10/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "chernivtsi",
@@ -322,7 +322,7 @@
    "file": "chernivtsi/11.json",
    "image": "https://api.svitlobot.in.ua/timetables/chernivtsi/11.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/chernivtsi/11/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "chernivtsi",
@@ -1015,7 +1015,7 @@
    "file": "kirovohrad/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/1.1/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1951,7 +1951,7 @@
    "file": "mykolaiv/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.1/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1969,7 +1969,7 @@
    "file": "mykolaiv/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/6.1/today.png",
-   "updated_at": "2026-12-28T04:02:00+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "mykolaiv",
@@ -2545,7 +2545,7 @@
    "file": "vinnytsia/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.1/today.png",
-   "updated_at": "2026-12-28T14:37:26+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2554,7 +2554,7 @@
    "file": "vinnytsia/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/2.2/today.png",
-   "updated_at": "2026-12-28T14:17:24+02:00"
+   "updated_at": "2026-12-28T17:52:56+02:00"
   },
   {
    "region": "vinnytsia",
