@@ -1942,7 +1942,7 @@
    "file": "mykolaiv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2/today.png",
-   "updated_at": "2026-12-28T20:57:57+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1951,7 +1951,7 @@
    "file": "mykolaiv/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/5.1/today.png",
-   "updated_at": "2026-12-28T20:57:57+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "mykolaiv",
@@ -2329,7 +2329,7 @@
    "file": "sumy/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/2.1/today.png",
-   "updated_at": "2026-12-29T12:26:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "sumy",
@@ -2338,7 +2338,7 @@
    "file": "sumy/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/2.2/today.png",
-   "updated_at": "2026-12-29T12:26:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "sumy",
@@ -2347,7 +2347,7 @@
    "file": "sumy/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/3.1/today.png",
-   "updated_at": "2026-12-29T12:26:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "sumy",
@@ -2356,7 +2356,7 @@
    "file": "sumy/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/3.2/today.png",
-   "updated_at": "2026-12-29T12:26:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "sumy",
@@ -2365,7 +2365,7 @@
    "file": "sumy/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/4.1/today.png",
-   "updated_at": "2026-12-29T12:26:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "sumy",
@@ -2374,7 +2374,7 @@
    "file": "sumy/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/4.2/today.png",
-   "updated_at": "2026-12-29T12:26:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "sumy",
@@ -2383,7 +2383,7 @@
    "file": "sumy/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/sumy/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/sumy/5.1/today.png",
-   "updated_at": "2026-12-29T12:26:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "sumy",
@@ -2671,7 +2671,7 @@
    "file": "volyn/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/3.1/today.png",
-   "updated_at": "2026-12-29T11:51:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "volyn",
@@ -2680,7 +2680,7 @@
    "file": "volyn/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/3.2/today.png",
-   "updated_at": "2026-12-29T11:51:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "volyn",
@@ -2689,7 +2689,7 @@
    "file": "volyn/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.1/today.png",
-   "updated_at": "2026-12-29T11:51:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "volyn",
@@ -2698,7 +2698,7 @@
    "file": "volyn/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/volyn/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/volyn/4.2/today.png",
-   "updated_at": "2026-12-29T11:51:51+02:00"
+   "updated_at": "2026-12-29T13:36:51+02:00"
   },
   {
    "region": "volyn",
