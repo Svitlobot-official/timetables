@@ -1996,7 +1996,7 @@
    "file": "odesa/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/1.2/today.png",
-   "updated_at": "2026-12-29T10:06:51+02:00"
+   "updated_at": "2026-12-29T16:56:50+02:00"
   },
   {
    "region": "odesa",
@@ -2023,7 +2023,7 @@
    "file": "odesa/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/odesa/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/odesa/3.1/today.png",
-   "updated_at": "2026-12-29T12:01:51+02:00"
+   "updated_at": "2026-12-29T16:56:50+02:00"
   },
   {
    "region": "odesa",
