@@ -1132,7 +1132,7 @@
    "file": "kyiv/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv/2.1/today.png",
-   "updated_at": "2026-12-29T00:21:51+02:00"
+   "updated_at": "2026-12-29T07:46:50+02:00"
   },
   {
    "region": "kyiv",
@@ -1222,7 +1222,7 @@
    "file": "kyiv/12.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv/12.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv/12.1/today.png",
-   "updated_at": "2026-12-29T00:21:51+02:00"
+   "updated_at": "2026-12-29T07:46:50+02:00"
   },
   {
    "region": "kyiv",
