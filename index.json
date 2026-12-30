@@ -1897,7 +1897,7 @@
    "file": "mykolaiv/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.1/today.png",
-   "updated_at": "2026-12-30T11:05:54+02:00"
+   "updated_at": "2026-12-30T11:25:55+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1906,7 +1906,7 @@
    "file": "mykolaiv/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/2.2/today.png",
-   "updated_at": "2026-12-30T11:05:54+02:00"
+   "updated_at": "2026-12-30T11:25:55+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1915,7 +1915,7 @@
    "file": "mykolaiv/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.1/today.png",
-   "updated_at": "2026-12-30T08:36:50+02:00"
+   "updated_at": "2026-12-30T11:25:55+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1924,7 +1924,7 @@
    "file": "mykolaiv/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/3.2/today.png",
-   "updated_at": "2026-12-30T08:46:50+02:00"
+   "updated_at": "2026-12-30T11:25:55+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1933,7 +1933,7 @@
    "file": "mykolaiv/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.1/today.png",
-   "updated_at": "2026-12-30T08:46:50+02:00"
+   "updated_at": "2026-12-30T11:25:55+02:00"
   },
   {
    "region": "mykolaiv",
@@ -1942,7 +1942,7 @@
    "file": "mykolaiv/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/mykolaiv/4.2/today.png",
-   "updated_at": "2026-12-30T08:36:50+02:00"
+   "updated_at": "2026-12-30T11:25:55+02:00"
   },
   {
    "region": "mykolaiv",
@@ -2563,7 +2563,7 @@
    "file": "vinnytsia/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.1/today.png",
-   "updated_at": "2026-12-30T07:06:50+02:00"
+   "updated_at": "2026-12-30T11:20:55+02:00"
   },
   {
    "region": "vinnytsia",
@@ -2572,7 +2572,7 @@
    "file": "vinnytsia/3.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/vinnytsia/3.2/today.png",
-   "updated_at": "2026-12-30T07:06:50+02:00"
+   "updated_at": "2026-12-30T11:20:55+02:00"
   },
   {
    "region": "vinnytsia",
