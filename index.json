@@ -1042,7 +1042,7 @@
    "file": "kirovohrad/2.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/2.2/today.png",
-   "updated_at": "2026-12-31T09:50:31+02:00"
+   "updated_at": "2026-12-31T19:56:28+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1051,7 +1051,7 @@
    "file": "kirovohrad/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/3.1/today.png",
-   "updated_at": "2026-12-31T13:56:28+02:00"
+   "updated_at": "2026-12-31T19:56:28+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1087,7 +1087,7 @@
    "file": "kirovohrad/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/5.1/today.png",
-   "updated_at": "2026-12-31T13:56:28+02:00"
+   "updated_at": "2026-12-31T19:56:28+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1105,7 +1105,7 @@
    "file": "kirovohrad/6.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/6.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/6.1/today.png",
-   "updated_at": "2026-12-31T16:56:31+02:00"
+   "updated_at": "2026-12-31T19:56:28+02:00"
   },
   {
    "region": "kirovohrad",
