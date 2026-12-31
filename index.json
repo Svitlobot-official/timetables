@@ -511,7 +511,7 @@
    "file": "dnipro_dtek/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/3.1/today.png",
-   "updated_at": "2026-12-31T09:05:11+02:00"
+   "updated_at": "2026-12-31T17:16:28+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -547,7 +547,7 @@
    "file": "dnipro_dtek/5.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/5.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/5.1/today.png",
-   "updated_at": "2026-12-31T09:05:11+02:00"
+   "updated_at": "2026-12-31T17:16:28+02:00"
   },
   {
    "region": "dnipro_dtek",
@@ -628,7 +628,7 @@
    "file": "dnipro_dtek/12.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/12.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/dnipro_dtek/12.1/today.png",
-   "updated_at": "2026-12-31T09:05:11+02:00"
+   "updated_at": "2026-12-31T17:16:28+02:00"
   },
   {
    "region": "dnipro_dtek",
