@@ -1069,7 +1069,7 @@
    "file": "kirovohrad/4.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.1/today.png",
-   "updated_at": "2026-12-31T03:36:54+02:00"
+   "updated_at": "2026-12-31T07:36:54+02:00"
   },
   {
    "region": "kirovohrad",
@@ -1078,7 +1078,7 @@
    "file": "kirovohrad/4.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kirovohrad/4.2/today.png",
-   "updated_at": "2026-12-31T03:36:54+02:00"
+   "updated_at": "2026-12-31T07:36:54+02:00"
   },
   {
    "region": "kirovohrad",
