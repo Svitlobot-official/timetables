@@ -1681,7 +1681,7 @@
    "file": "kyiv_oblast/2.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/kyiv_oblast/2.1/today.png",
-   "updated_at": "2027-01-02T09:06:50+02:00"
+   "updated_at": "2027-01-02T09:46:54+02:00"
   },
   {
    "region": "kyiv_oblast",
@@ -2959,7 +2959,7 @@
    "file": "zhytomyr/1.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.1/today.png",
-   "updated_at": "2027-01-02T08:36:54+02:00"
+   "updated_at": "2027-01-02T09:46:54+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2968,7 +2968,7 @@
    "file": "zhytomyr/1.2.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.2.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/1.2/today.png",
-   "updated_at": "2027-01-02T08:56:53+02:00"
+   "updated_at": "2027-01-02T09:46:54+02:00"
   },
   {
    "region": "zhytomyr",
@@ -2995,7 +2995,7 @@
    "file": "zhytomyr/3.1.json",
    "image": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.1.png",
    "image_today": "https://api.svitlobot.in.ua/timetables/zhytomyr/3.1/today.png",
-   "updated_at": "2027-01-02T08:56:53+02:00"
+   "updated_at": "2027-01-02T09:46:54+02:00"
   },
   {
    "region": "zhytomyr",
